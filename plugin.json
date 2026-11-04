@@ -1,0 +1,27 @@
+{
+  "name": "mytools-clock",
+  "pluginName": "打卡",
+  "description": "成对记录上下班，计算最早下班时间与多周期工时统计",
+  "version": "0.1.0",
+  "author": "MyTools",
+  "main": "index.html",
+  "icon": "icon.svg",
+  "apiVersion": 1,
+  "capabilities": [
+    "storage.get",
+    "storage.set",
+    "fs.exporttext"
+  ],
+  "features": [
+    {
+      "code": "clock",
+      "explain": "上下班打卡与工时统计",
+      "cmds": [
+        "打卡",
+        "上班打卡",
+        "工时",
+        "clock"
+      ]
+    }
+  ]
+}
