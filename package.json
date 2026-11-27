@@ -1,6 +1,6 @@
 {
   "name": "@mytools-all/mytools-clock",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "main": "index.html",
   "license": "MIT",
@@ -31,5 +31,8 @@
   "homepage": "https://github.com/mytools-all/mytools-clock#readme",
   "bugs": {
     "url": "https://github.com/mytools-all/mytools-clock/issues"
+  },
+  "engines": {
+    "mytools": ">=0.2.0 <0.3.0"
   }
 }

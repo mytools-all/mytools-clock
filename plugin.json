@@ -2,7 +2,7 @@
   "name": "mytools-clock",
   "pluginName": "打卡",
   "description": "成对记录上下班，计算最早下班时间与多周期工时统计",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "MyTools",
   "main": "index.html",
   "icon": "icon.svg",
@@ -23,5 +23,8 @@
         "clock"
       ]
     }
-  ]
+  ],
+  "engines": {
+    "mytools": ">=0.2.0 <0.3.0"
+  }
 }
